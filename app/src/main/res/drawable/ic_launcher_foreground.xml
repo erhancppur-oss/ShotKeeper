@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Phone frame with a text page and a small clock: "screenshots with a timer" -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M40,28h24a5,5 0,0 1,5 5v42a5,5 0,0 1,-5 5h-24a5,5 0,0 1,-5 -5v-42a5,5 0,0 1,5 -5z" />
+    <path android:fillColor="#0E7C7B"
+        android:pathData="M41,35h22v36h-22z" />
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M44,39h16v2.5h-16zM44,44h12v2.5h-12zM44,49h16v2.5h-16zM44,54h9v2.5h-9z" />
+    <path android:fillColor="#FFC845"
+        android:pathData="M66,58m-11,0a11,11 0,1 1,22 0a11,11 0,1 1,-22 0" />
+    <path android:fillColor="#0E7C7B"
+        android:pathData="M64.8,51h2.4v6.3l4.3,2.5l-1.2,2.1l-5.5,-3.2z" />
+</vector>
